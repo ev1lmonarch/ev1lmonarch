@@ -1,4 +1,4 @@
-# [👑 Visit DMAD — daddymonarch.github.io](https://daddymonarch.github.io/)
+# [Visit DMAD — daddymonarch.com](https://daddymonarch.com/)
 
-## **[➡️ Go to https://daddymonarch.github.io/](https://daddymonarch.github.io/)**
+## **[Go to https://daddymonarch.com/](https://daddymonarch.com/)**
 
